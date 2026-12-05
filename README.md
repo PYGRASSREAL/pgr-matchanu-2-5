@@ -24,7 +24,7 @@ Single Image to **3D Gaussian Splatting (3DGS)**, **Aligned GLB Collision**, and
   * รับ **API Endpoint + API Key** สำหรับเชื่อมต่อเข้ากับแพลตฟอร์ม, เกม, หรือระบบขององค์กรโดยตรง
   * รองรับการขยายระดับ Production บน Dedicated Cloud GPU (กรุณาติดต่อทีมงานเพื่อประเมินขนาดการใช้งานและใบเสนอราคา)
 * **ช่องทางติดต่อขอรับสิทธิ์และใบเสนอราคา:**
-  * 📧 **Email:** `pat@pygrassreal.ai`
+  * 📧 **Email:** `enterprise@pygrassreal.ai`
   * 🌐 **Website:** `https://pygrassreal.ai`
 
 ---

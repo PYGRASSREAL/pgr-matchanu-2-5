@@ -1,0 +1,35 @@
+# 🌊 Matchanu AI Engine 2.5 (`.py3s` Spatial Asset API)
+
+Single Image to **3D Gaussian Splatting (3DGS)**, **Aligned GLB Collision**, and **3D Print** inside a Unified **`.py3s` v2.0** Spatial Asset Container.
+
+[![License](https://img.shields.io/badge/License-Commercial_Proprietary-red.svg)](LICENSE)
+[![Format](https://img.shields.io/badge/Format-.py3s_v2.0-cyan.svg)](https://pygrassreal.ai)
+
+---
+
+## ⚡ จุดเด่นของ `.py3s` (All-in-One Spatial Asset)
+
+* **SPZ Compressed 3DGS:** ภาพ 3D Gaussian Splatting ความละเอียดสูง (รองรับสูงสุด 1M+ Splats) บีบอัดขนาดเล็กลง ~8–10 เท่า โหลดบนเว็บได้ลื่นไหล
+* **Aligned Low-Poly GLB Collision:** มีโมเดล Collision สำหรับระบบฟิสิกส์และ Interaction ที่พิกัดตรงกับ 3DGS พร้อมใช้ในเกมและ Spatial Web
+* **Native 3D Print Ready:** แนบโครงสร้าง Solid Mesh และโปรไฟล์การพิมพ์พร้อมส่งเข้า Slicer (Creality Print 7.2, Bambu Studio, OrcaSlicer) จบในไฟล์เดียว
+* **Dedicated API Delivery:** ให้บริการในรูปแบบ **API Endpoint** โดยไม่ต้องติดตั้งหรือดูแล GPU Infrastructure เอง
+
+---
+
+## 💼 การใช้งานเชิงพาณิชย์ & Enterprise API
+
+ซอฟต์แวร์และเอนจิน **Matchanu 2.5** สงวนสิทธิ์เฉพาะการใช้งานผ่าน **API ที่ได้รับอนุญาตจาก PyGrassReal** เท่านั้น
+
+* **Commercial & Enterprise API Licensing:**
+  * รับ **API Endpoint + API Key** สำหรับเชื่อมต่อเข้ากับแพลตฟอร์ม, เกม, หรือระบบขององค์กรโดยตรง
+  * รองรับการขยายระดับ Production บน Dedicated Cloud GPU (กรุณาติดต่อทีมงานเพื่อประเมินขนาดการใช้งานและใบเสนอราคา)
+* **ช่องทางติดต่อขอรับสิทธิ์และใบเสนอราคา:**
+  * 📧 **Email:** `pat@pygrassreal.ai`
+  * 🌐 **Website:** `https://pygrassreal.ai`
+
+---
+
+## 📄 License
+
+Proprietary & Commercial License — สงวนลิขสิทธิ์โดย **PyGrassReal**  
+ห้ามทำซ้ำ แจกจ่าย หรือนำไปใช้ในเชิงพาณิชย์โดยไม่ได้รับอนุญาตเป็นลายลักษณ์อักษร ดูรายละเอียดเพิ่มเติมในไฟล์ [LICENSE](LICENSE)

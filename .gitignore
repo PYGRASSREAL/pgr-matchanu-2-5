@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.py3s
+*.3mf
+*.ply
+*.splat
+outputs/
+ckpts/
+.env*
+.DS_Store

@@ -12,12 +12,15 @@ Copyright (c) 2026 PyGrassReal. All Rights Reserved.
    Enterprise License Agreement with PyGrassReal, you may NOT:
    (a) Copy, modify, distribute, sublicense, sell, or host the Software;
    (b) Reverse engineer, decompile, or extract the proprietary pipeline;
-   (c) Use the Software or its APIs for any commercial or production purpose.
+   (c) Use the Software or its APIs for any commercial or production purpose;
+   (d) Resell, white-label, or offer .py3s file-conversion services to third
+       parties without an active Enterprise / Reseller License Agreement.
 
 3. COMMERCIAL & ENTERPRISE API LICENSING
-   Access to the Matchanu 2.5 API and Commercial / Enterprise plans
-   requires an active Commercial Agreement and API Key issued by PyGrassReal.
-   Pricing and usage quotas are provided upon direct inquiry.
+   Access to the Matchanu 2.5 API and Enterprise / Reseller plans
+   (starting at $36,000 USD/year, including up to 300,000 conversions/year;
+   overage billed per unit) requires an active Commercial Agreement and API Key
+   issued by PyGrassReal.
 
    For commercial inquiries and API access, contact:
    Email: enterprise@pygrassreal.ai

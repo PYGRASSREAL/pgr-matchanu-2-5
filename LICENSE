@@ -7,12 +7,15 @@ Copyright (c) 2026 PyGrassReal. All Rights Reserved.
    and .py3s packing/alignment pipeline ("Software") are the proprietary
    intellectual property of PyGrassReal.
 
-2. RESTRICTIONS
+2. PERSONAL / NON-COMMERCIAL USE & RESTRICTIONS
+   You may use official PyGrassReal services or viewer tools solely for
+   personal, educational, or non-commercial evaluation of .py3s assets.
    Unless you have entered into a separate written Commercial API or
    Enterprise License Agreement with PyGrassReal, you may NOT:
    (a) Copy, modify, distribute, sublicense, sell, or host the Software;
    (b) Reverse engineer, decompile, or extract the proprietary pipeline;
-   (c) Use the Software or its APIs for any commercial or production purpose;
+   (c) Use the Software, its APIs, or generated outputs for any commercial or
+       production purpose;
    (d) Resell, white-label, or offer .py3s file-conversion services to third
        parties without an active Enterprise / Reseller License Agreement.
 

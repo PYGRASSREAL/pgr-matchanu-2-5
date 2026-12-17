@@ -1,16 +1,19 @@
 # 🌊 Matchanu AI Engine 2.5 (`.py3s` Spatial Asset API)
 
-Single Image to **3D Gaussian Splatting (3DGS)**, **Aligned GLB Collision**, and **3D Print** inside a Unified **`.py3s` v2.0** Spatial Asset Container.
+Single Image to **3D Gaussian Splatting (3DGS)**, **Aligned Collision Mesh**, and **3D Print** inside a Unified **`.py3s` v2.0** Spatial Asset Container.
 
 [![License](https://img.shields.io/badge/License-Commercial_Proprietary-red.svg)](LICENSE)
 [![Format](https://img.shields.io/badge/Format-.py3s_v2.0-cyan.svg)](https://pygrassreal.ai)
+[![Status](https://img.shields.io/badge/Status-In_Development-yellow.svg)](https://pygrassreal.ai)
+
+> **หมายเหตุ:** ฟอร์แมตไฟล์ `.py3s` อยู่ในช่วงกำลังพัฒนา (Under Active Development) โครงสร้างและรายละเอียดบางส่วนอาจมีการปรับปรุงเพิ่มเติมในเวอร์ชันถัดไป
 
 ---
 
 ## ⚡ จุดเด่นของ `.py3s` (All-in-One Spatial Asset)
 
-* **SPZ Compressed 3DGS:** ภาพ 3D Gaussian Splatting ความละเอียดสูง (รองรับสูงสุด 1M+ Splats) บีบอัดขนาดเล็กลง ~8–10 เท่า โหลดบนเว็บได้ลื่นไหล
-* **Aligned Low-Poly GLB Collision:** มีโมเดล Collision สำหรับระบบฟิสิกส์และ Interaction ที่พิกัดตรงกับ 3DGS พร้อมใช้ในเกมและ Spatial Web
+* **Compressed 3DGS:** ภาพ 3D Gaussian Splatting ความละเอียดสูง (รองรับสูงสุด 1M+ Splats) บีบอัดขนาดเล็กลง ~8–10 เท่า โหลดบนเว็บได้ลื่นไหล
+* **Aligned Low-Poly Collision Mesh:** มีโมเดล Collision สำหรับระบบฟิสิกส์และ Interaction ที่พิกัดตรงกับ 3DGS พร้อมใช้ในเกมและ Spatial Web
 * **Native 3D Print Ready:** แนบโครงสร้าง Solid Mesh และโปรไฟล์การพิมพ์พร้อมส่งเข้า Slicer (Creality Print 7.2, Bambu Studio, OrcaSlicer) จบในไฟล์เดียว
 * **Dedicated API Delivery:** ให้บริการในรูปแบบ **API Endpoint** โดยไม่ต้องติดตั้งหรือดูแล GPU Infrastructure เอง
 

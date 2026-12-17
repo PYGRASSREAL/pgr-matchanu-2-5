@@ -23,8 +23,8 @@ Single Image to **3D Gaussian Splatting (3DGS)**, **Aligned Collision Mesh**, an
 
 ซอฟต์แวร์และเอนจิน **Matchanu 2.5** อนุญาตให้ใช้งานเพื่อ **การศึกษาหรือใช้ส่วนตัว (Non-Commercial)** ผ่านบริการของ PyGrassReal ได้ฟรี ส่วนการใช้งานเชิงพาณิชย์สงวนสิทธิ์เฉพาะผ่าน **API ที่ได้รับอนุญาตจาก PyGrassReal** เท่านั้น
 
-* **Personal / Engineering & Manufacturing Use (`CAD / IFC / G-code / 3MF`):**
-  * อนุญาตให้นำไฟล์ `.py3s` และงานสายวิศวกรรม (`CAD`, `IFC`, `G-code`, `3MF`) ไปใช้ส่วนตัว ศึกษา หรือส่งต่อในงานออกแบบ/การผลิตได้ฟรี (**ห้ามนำไปเปิดขายใน API Marketplace หรือเปิดบริการแปลงไฟล์แข่ง**)
+* **Personal / Engineering & Manufacturing Use:**
+  * อนุญาตให้นำไฟล์ `.py3s` และงานสายวิศวกรรมไปใช้ส่วนตัว ศึกษา หรือส่งต่อในงานออกแบบ/การผลิตได้ฟรี (**ห้ามนำไปเปิดขายใน API Marketplace หรือเปิดบริการแปลงไฟล์แข่ง**)
 * **Enterprise & API Marketplace Plan (`$36,000 USD / ปี`):**
   * รับ **API Endpoint + API Key** สำหรับ **Matchanu 2.5 API** (อายุการใช้งาน 1 ปี — หมดอายุเมื่อครบกำหนดหากไม่ต่อสัญญา)
   * อนุญาตให้นำไปใช้งานในองค์กร หรือเปิดให้บริการ/ขายต่อผ่าน **API Marketplace** ได้ตามสัญญาที่ตกลงกับ PyGrassReal
